@@ -35,7 +35,7 @@ Latest release:
 
 | Product | The problem it takes on |
 |---|---|
-| [FitWardrobe](https://aryanpanwar.in/case-studies/fitwardrobe) | People own plenty of clothes but still struggle to pick an outfit each day. An AI stylist for Android and web that keeps the wardrobe on your device. [fitwardrobe.me](https://fitwardrobe.me) |
+| [FitWardrobe](https://aryanpanwar.in/case-studies/fitwardrobe) | People own plenty of clothes but still struggle to pick an outfit each day. An AI outfit planner, coming soon to Android and the web: your wardrobe stays on your device, and the suggestions come from cloud AI. [fitwardrobe.me](https://fitwardrobe.me) |
 | [Mithivoices](https://aryanpanwar.in/case-studies/mithivoices) | Small teams want real-time voice agents without a research team. An open-source voice AI toolkit. [Code](https://github.com/mithivoices/ai-voice-platform) |
 | [Credex spend audit](https://aryanpanwar.in/case-studies/credex-spend-audit) | SaaS spend leaks through unused seats and overlapping tools. A concept that reads invoices and flags the waste in a report a CFO can forward. |
 
